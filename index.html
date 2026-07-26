@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexFlow | Your Ultimate Gym Guide</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">FLEX<span>FLOW</span></a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#workouts">Workouts</a>
+                <button id="theme-toggle" aria-label="Toggle Theme">
+                    <span class="icon">🌙</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Unlock Your <span class="highlight">Peak Potential</span></h1>
+                <p>Tailored workout routines for every fitness level. Whether you're looking to build strength, improve flexibility, or burn fat, we've got you covered.</p>
+                <div class="cta-group">
+                    <a href="#workouts" class="btn btn-primary">Get Started</a>
+                    <a href="#workouts" class="btn btn-secondary">Browse Workouts</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose FlexFlow?</h2>
+                <p>Designed by trainers, used by thousands.</p>
+            </div>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔥</div>
+                    <h3>Diverse Categories</h3>
+                    <p>From HIIT to Yoga, we cover every modality of fitness.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⏱️</div>
+                    <h3>Time Efficient</h3>
+                    <p>Workouts designed to fit into your busy daily schedule.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Structured Steps</h3>
+                    <p>Clear, easy-to-follow instructions for every single move.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="workouts" class="workouts">
+        <div class="container">
+            <div class="section-title">
+                <h2>Workout Library</h2>
+                <p>Filter by category to find your perfect match.</p>
+            </div>
+
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="All">All</button>
+                <button class="filter-btn" data-filter="Strength">Strength</button>
+                <button class="filter-btn" data-filter="Cardio">Cardio</button>
+                <button class="filter-btn" data-filter="HIIT">HIIT</button>
+                <button class="filter-btn" data-filter="Flexibility">Flexibility</button>
+            </div>
+
+            <div id="workout-grid" class="workout-grid">
+                <!-- Injected by script.js -->
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 FlexFlow Fitness. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

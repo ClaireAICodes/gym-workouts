@@ -1,0 +1,85 @@
+[
+  {
+    "id": 1,
+    "name": "Push Day - Strength",
+    "category": "Strength",
+    "difficulty": "Intermediate",
+    "duration": "60 mins",
+    "equipment": "Dumbbells, Bench",
+    "steps": [
+      "Bench Press: 3 sets of 8-10 reps",
+      "Overhead Press: 3 sets of 10 reps",
+      "Incline Dumbbell Flyes: 3 sets of 12 reps",
+      "Tricep Dips: 3 sets to failure"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Full Body HIIT",
+    "category": "HIIT",
+    "difficulty": "Advanced",
+    "duration": "20 mins",
+    "equipment": "None",
+    "steps": [
+      "Burpees: 45 seconds on, 15 seconds off",
+      "Mountain Climbers: 45 seconds on, 15 seconds off",
+      "Jump Squats: 45 seconds on, 15 seconds off",
+      "Plank Jacks: 45 seconds on, 15 seconds off"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Morning Yoga Flow",
+    "category": "Flexibility",
+    "difficulty": "Beginner",
+    "duration": "15 mins",
+    "equipment": "Mat",
+    "steps": [
+      "Child's Pose: 1 minute",
+      "Downward Facing Dog: 1 minute",
+      "Warrior I & II: 1 minute each side",
+      "Cat-Cow Stretch: 1 minute"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Steady State Cardio",
+    "category": "Cardio",
+    "difficulty": "Beginner",
+    "duration": "30 mins",
+    "equipment": "Treadmill or Bike",
+    "steps": [
+      "Warm up: 5 mins light pace",
+      "Main set: 20 mins at 70% max heart rate",
+      "Cool down: 5 mins stretching"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Pull Day - Strength",
+    "category": "Strength",
+    "difficulty": "Intermediate",
+    "duration": "60 mins",
+    "equipment": "Barbell, Pull-up Bar",
+    "steps": [
+      "Deadlifts: 3 sets of 5 reps",
+      "Pull-ups: 3 sets to failure",
+      "Bent Over Rows: 3 sets of 10 reps",
+      "Bicep Curls: 3 sets of 12 reps"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Core Blaster",
+    "category": "HIIT",
+    "difficulty": "Intermediate",
+    "duration": "10 mins",
+    "equipment": "None",
+    "steps": [
+      "Russian Twists: 1 minute",
+      "Leg Raises: 1 minute",
+      "V-Ups: 1 minute",
+      "Side Planks: 30 seconds each side"
+    ]
+  }
+]
